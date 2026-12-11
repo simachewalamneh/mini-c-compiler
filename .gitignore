@@ -1,0 +1,7 @@
+lex.yy.c
+minic
+minic.tab.c
+minic.tab.h
+*.o
+*~
+*.swp
